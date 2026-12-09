@@ -84,6 +84,7 @@ function purge($path) {
 }
 
 if (is_file("$HERE/PAUSE")) { exit(0); }
+if (!is_dir("$SITE/living-in-agreement")) { logline("Website folder not found at $SITE. Nothing changed."); exit(1); }
 
 $lock = fopen("$HERE/.lock", 'c');
 if (!flock($lock, LOCK_EX | LOCK_NB)) { exit(0); }
