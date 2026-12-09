@@ -7,11 +7,16 @@ import { site } from '@/lib'
    Posts appear here automatically when he clicks Publish in Video To Blog.
    The publication's feed blocks direct reads from other websites, so it is
    read through rss2json.com, which returns it with the right permissions.
-   That service refreshes the feed about once an hour. */
+   That service keeps a saved copy of each feed address. To make sure posts
+   that are unpublished drop off within the hour, the feed address carries a
+   tag that changes every hour, so the service reads a fresh copy each hour. */
 
 type Post = { title: string; link: string; date: string; summary: string; image: string }
 
-const FEED = `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(site.blogFeed)}`
+function feedUrl() {
+  const hour = Math.floor(Date.now() / 3600000)
+  return `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(`${site.blogFeed}?h=${hour}`)}`
+}
 
 function clean(text: string) {
   const div = typeof document !== 'undefined' ? document.createElement('div') : null
@@ -31,7 +36,7 @@ export default function BlogFeed({ limit = 12, dark = false }: { limit?: number;
 
   useEffect(() => {
     let cancelled = false
-    fetch(FEED)
+    fetch(feedUrl())
       .then((r) => r.json())
       .then((j) => {
         if (cancelled) return
