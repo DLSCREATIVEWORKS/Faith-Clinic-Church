@@ -13,7 +13,7 @@ export default function HomePage() {
         </div>
         <div className="lamp" aria-hidden="true" />
         <div className="wrap">
-          <p className="eyebrow rise">Faith Clinic Christian Center · Amarillo, Texas</p>
+          <p className="eyebrow rise">Faith Clinic Church · Amarillo, Texas</p>
           <h1 className="rise d1">
             <span className="sr-only">Faith Clinic Church (Faith Clinic Christian Center) in Amarillo, Texas: </span>
             Faith comes by <em>hearing.</em>
