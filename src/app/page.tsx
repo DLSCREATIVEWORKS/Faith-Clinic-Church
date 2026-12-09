@@ -175,10 +175,10 @@ export default function HomePage() {
               <h3>Transformation</h3>
               <p>Change begins within. The journey to your best self.</p>
             </a>
-            <Link className="book reveal" href="/books/">
-              <div className="cover"><img src="/images/cover-living-in-agreement.jpg" alt="Book cover: Living in Agreement" /></div>
+            <Link className="book reveal" href="/books/#living-in-agreement">
+              <div className="cover"><img src="/images/cover-living-in-agreement-final.jpg" alt="Book cover: Living in Agreement" /></div>
               <h3>Living in Agreement</h3>
-              <p>Coming soon. The power of Amen.</p>
+              <p>New December 15. Read the free preview.</p>
             </Link>
             <a className="book reveal" href={site.newBelievers}>
               <div className="cover"><img src="/images/cover-new-believers.jpg" alt="Book cover: I Gave My Life to Jesus. Now What?" /></div>

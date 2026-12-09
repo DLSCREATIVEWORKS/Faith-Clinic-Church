@@ -2,7 +2,9 @@ import Link from 'next/link'
 import { NextStep, PageHero, Verse } from '@/components/Blocks'
 import { site, pageMeta } from '@/lib'
 
-export const metadata = pageMeta('Books by Dr. Lee A. Simpson', 'Books by Dr. Lee A. Simpson, pastor of Faith Clinic Church: Lord, Teach Us to Pray; Transformation: Change Begins Within; and a free book for new believers.', '/books/')
+export const metadata = pageMeta('Books by Dr. Lee A. Simpson', 'Books by Dr. Lee A. Simpson, pastor of Faith Clinic Church: Living in Agreement (read the free preview); Lord, Teach Us to Pray; Transformation: Change Begins Within; and a free book for new believers.', '/books/')
+
+const preview = '/books/living-in-agreement-free-preview.pdf'
 
 export default function Books() {
   return (
@@ -11,20 +13,24 @@ export default function Books() {
         <p>Books by Dr. Lee A. Simpson on prayer and spiritual transformation, written out of his prayer life, his study of Scripture, and more than 40 years of ministry.</p>
       </PageHero>
 
-      <section>
+      <section id="living-in-agreement">
         <div className="wrap split">
           <div className="photo cover-shot reveal" style={{ maxWidth: 340, justifySelf: 'center' }}>
-            <img src="/images/cover-lord-teach-us-to-pray.jpg" alt="Book cover: Lord, Teach Us to Pray by Dr. Lee A. Simpson" />
+            <a href={preview} target="_blank" rel="noopener">
+              <img src="/images/cover-living-in-agreement-final.jpg" alt="Book cover: Living in Agreement, How the Power of Amen Releases Healing, Miracles, and the Promises of God, by Dr. Lee A. Simpson" />
+            </a>
           </div>
           <div className="prose reveal">
-            <p className="tag">Prayer · Intimacy · Presence</p>
-            <h2>Lord, Teach Us to Pray</h2>
-            <p><i>A Journey to the Heart of Intimacy With God</i></p>
-            <p>Not a duty. A divine invitation. This book moves you past prayer formulas and into prayer as a living conversation with God. Learn to pray from peace, not pressure.</p>
-            <p>Paperback $12.99 · Kindle $7.99</p>
+            <p className="tag">New release · December 15, 2026</p>
+            <h2>Living in Agreement</h2>
+            <p><i>How the Power of Amen Releases Healing, Miracles, and the Promises of God</i></p>
+            <p>The prayer might take two minutes. The agreement may have to hold for months. Dr. Simpson shows you what amen really means, and how to keep agreeing with God after you say it: in the hospital room, at the kitchen table, and in the long wait before the answer comes.</p>
+            <p>Pray. Believe. Agree. Receive. Read the Introduction and Chapter One free, today.</p>
             <div className="cta" style={{ marginTop: 6 }}>
-              <a className="btn navy" href={site.ltutp}>Get it on Amazon</a>
+              <a className="btn gold" href={preview} target="_blank" rel="noopener">Read the free preview</a>
+              <a className="btn line" href={preview} download>Download the PDF</a>
             </div>
+            <p style={{ fontSize: '.9rem', marginTop: 10 }}>Free PDF, 26 pages. The complete book arrives December 15, 2026, on Amazon and from LifeBook Publishing.</p>
           </div>
         </div>
       </section>
@@ -35,18 +41,18 @@ export default function Books() {
             <h2>More from Dr. Simpson</h2>
           </div>
           <div className="shelf">
+            <a className="book reveal" href={site.ltutp}>
+              <div className="cover"><img src="/images/cover-lord-teach-us-to-pray.jpg" alt="Book cover: Lord, Teach Us to Pray by Dr. Lee A. Simpson" /></div>
+              <p className="tag">Prayer · Intimacy · Presence</p>
+              <h3>Lord, Teach Us to Pray</h3>
+              <p>A journey to the heart of intimacy with God. Prayer as a living conversation, not a duty. Paperback $12.99 · Kindle $7.99 on Amazon.</p>
+            </a>
             <a className="book reveal" href={site.transformation}>
               <div className="cover"><img src="/images/cover-transformation.jpg" alt="Book cover: Transformation, Change Begins Within" /></div>
               <p className="tag">Identity · Growth · Renewal</p>
               <h3>Transformation: Change Begins Within</h3>
               <p>The journey to your best self. Spirit-led growth into the person God created you to be. Available on Amazon.</p>
             </a>
-            <div className="book reveal">
-              <div className="cover"><img src="/images/cover-living-in-agreement.jpg" alt="Book cover: Living in Agreement" /></div>
-              <p className="tag">Coming soon</p>
-              <h3>Living in Agreement</h3>
-              <p>How the power of Amen releases healing, miracles, and the promises of God.</p>
-            </div>
             <div className="book reveal">
               <div className="cover text"><b>They Are Not Aliens</b><span>Spiritual warfare</span></div>
               <p className="tag">Coming soon</p>
