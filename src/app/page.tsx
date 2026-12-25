@@ -8,22 +8,30 @@ export default function HomePage() {
   return (
     <>
       <div className="hero">
-        <div className="hero-photo">
-          <img src="/images/hero-worship.jpg" alt="A full sanctuary worshiping with raised hands and open Bibles, beside a pulpit with an open Bible under a brass lamp" />
-        </div>
-        <div className="lamp" aria-hidden="true" />
+        <div className="hero-light" aria-hidden="true" />
+        <img className="hero-pastor" src="/images/hero-dr-simpson.webp" width={712} height={688} fetchPriority="high" alt="Dr. Lee A. Simpson, Senior Pastor of Faith Clinic Church" />
         <div className="wrap">
-          <p className="eyebrow rise">Faith Clinic Church · Amarillo, Texas</p>
+          <p className="eyebrow rise">Amarillo, Texas</p>
           <h1 className="rise d1">
             <span className="sr-only">Faith Clinic Church (Faith Clinic Christian Center) in Amarillo, Texas: </span>
-            Faith comes by <em>hearing.</em>
+            What if <em>church</em> felt like <em>family?</em>
           </h1>
-          <p className="lede rise d2">
-            Come hear the Word of God taught plainly, so you can believe it, live it and win in life. Under the leadership of Dr. Lee A. Simpson and Pastor Pat Simpson.
+          <p className="hero-tag rise d2">
+            Grow in faith. Follow Jesus. <span>Find purpose.</span>
           </p>
           <div className="cta rise d3">
-            <Link className="btn gold" href="/plan-your-visit/">Plan your visit</Link>
-            <Link className="btn ghost" href="/watch/">Watch live on Sunday</Link>
+            <Link className="btn gold" href="/plan-your-visit/">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10.5h16M8 3.5v4M16 3.5v4M8 14h2M14 14h2M8 17h2M14 17h2" /></svg>
+              Plan your visit
+            </Link>
+            <Link className="btn ghost" href="/watch/">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" /><path className="fill" d="M10 8l6 4-6 4z" /></svg>
+              Watch online
+            </Link>
+          </div>
+          <div className="hero-sign rise d3">
+            <img src="/images/hero-bible.webp" width={520} height={120} alt="" />
+            <p><b>Dr. Lee A. Simpson</b> Senior Pastor</p>
           </div>
         </div>
       </div>
