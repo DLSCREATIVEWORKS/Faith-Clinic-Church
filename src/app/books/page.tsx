@@ -2,9 +2,9 @@ import Link from 'next/link'
 import { NextStep, PageHero, Verse } from '@/components/Blocks'
 import { site, pageMeta } from '@/lib'
 
-export const metadata = pageMeta('Books by Dr. Lee A. Simpson', 'Books by Dr. Lee A. Simpson, pastor of Faith Clinic Church: Living in Agreement (read the free preview); Lord, Teach Us to Pray; Transformation: Change Begins Within; and a free book for new believers.', '/books/')
+export const metadata = pageMeta('Books by Dr. Lee A. Simpson', 'Books by Dr. Lee A. Simpson, pastor of Faith Clinic Church: Living in Agreement (available on Amazon); Lord, Teach Us to Pray; Transformation: Change Begins Within; and a free book for new believers.', '/books/')
 
-const preview = '/books/living-in-agreement-free-preview.pdf'
+const amazon = 'https://www.amazon.com/dp/B0HVS5JGXX'
 
 export default function Books() {
   return (
@@ -16,21 +16,19 @@ export default function Books() {
       <section id="living-in-agreement">
         <div className="wrap split">
           <div className="photo cover-shot reveal" style={{ maxWidth: 340, justifySelf: 'center' }}>
-            <a href={preview} target="_blank" rel="noopener">
-              <img src="/images/cover-living-in-agreement-final.jpg" alt="Book cover: Living in Agreement, How the Power of Amen Releases Healing, Miracles, and the Promises of God, by Dr. Lee A. Simpson" />
+            <a href={amazon} target="_blank" rel="noopener">
+              <img src="/images/living-in-agreement-paperback.jpg" alt="Book cover: Living in Agreement, How the Power of Amen Releases Healing, Miracles, and the Promises of God, by Dr. Lee A. Simpson" />
             </a>
           </div>
           <div className="prose reveal">
-            <p className="tag">New release · December 15, 2026</p>
+            <p className="tag">Paperback · Available now</p>
             <h2>Living in Agreement</h2>
             <p><i>How the Power of Amen Releases Healing, Miracles, and the Promises of God</i></p>
             <p>The prayer might take two minutes. The agreement may have to hold for months. Dr. Simpson shows you what amen really means, and how to keep agreeing with God after you say it: in the hospital room, at the kitchen table, and in the long wait before the answer comes.</p>
-            <p>Pray. Believe. Agree. Receive. Read the Introduction and Chapter One free, today.</p>
+            <p>Pray. Believe. Agree. Receive.</p>
             <div className="cta" style={{ marginTop: 6 }}>
-              <a className="btn gold" href={preview} target="_blank" rel="noopener">Read the free preview</a>
-              <a className="btn line" href={preview} download>Download the PDF</a>
+              <a className="btn gold" href={amazon} target="_blank" rel="noopener">Buy on Amazon</a>
             </div>
-            <p style={{ fontSize: '.9rem', marginTop: 10 }}>Free PDF, 26 pages. The complete book arrives December 15, 2026, on Amazon and from LifeBook Publishing.</p>
           </div>
         </div>
       </section>
