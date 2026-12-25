@@ -31,7 +31,10 @@ export default function HomePage() {
           </div>
           <div className="hero-sign rise d3">
             <img src="/images/hero-bible.webp" width={520} height={120} alt="" />
-            <p><b>Dr. Lee A. Simpson</b> Senior Pastor</p>
+            <div>
+              <p><b>Dr. Lee A. Simpson</b> Senior Pastor</p>
+              <p><b>Pastor Pat Simpson</b> Assistant Pastor</p>
+            </div>
           </div>
         </div>
       </div>

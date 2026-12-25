@@ -88,9 +88,10 @@ button:disabled{opacity:.7;cursor:wait}
 .hero .btn.ghost{border-color:var(--gold-bright);background:rgba(14,30,61,.6)}
 .hero .btn svg{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round}
 .hero .btn svg .fill{fill:currentColor;stroke:none}
-.hero-sign{display:flex;align-items:center;gap:20px;margin-top:28px}
-.hero-sign img{width:150px;height:auto;filter:drop-shadow(0 4px 16px rgba(255,186,70,.4))}
-.hero-sign p{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:#E4EAF5}
+.hero-sign{display:flex;align-items:center;gap:20px;margin-top:26px;max-width:43vw}
+.hero-sign div{display:flex;flex-wrap:wrap;gap:8px 26px}
+.hero-sign img{width:120px;height:auto;filter:drop-shadow(0 4px 16px rgba(255,186,70,.4))}
+.hero-sign p{font-size:.76rem;letter-spacing:.13em;text-transform:uppercase;color:#E4EAF5}
 .hero-sign b{display:block;font:italic 500 1.35rem/1.25 var(--display);letter-spacing:0;text-transform:none;color:#FFD366}
 .rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
 .rise.d1{animation-delay:.12s}.rise.d2{animation-delay:.26s}.rise.d3{animation-delay:.4s}
@@ -236,6 +237,7 @@ footer a:hover{text-decoration:underline}
   .hero-pastor{position:relative;right:auto;display:block;height:clamp(190px,57vw,385px);margin:min(3vw,15px) 0 0 auto}
   .hero .wrap{padding-top:18px;padding-bottom:36px;border-top:3px solid var(--gold-bright)}
   .hero h1{font-size:clamp(1.6rem,8.7vw,3.1rem);margin-top:8px}
+  .hero-sign{max-width:none}
   .split,.split.flip,.gift .split{grid-template-columns:1fr}
   .cards,.cards.two,.cards.four,.ways{grid-template-columns:1fr}
   .shelf{grid-template-columns:repeat(2,1fr)}
@@ -254,7 +256,9 @@ footer a:hover{text-decoration:underline}
   .hero .cta{gap:10px}
   .hero .btn{padding:13px 12px;font-size:.98rem;gap:8px}
   .hero .btn svg{width:20px;height:20px}
-  .hero-sign img{width:120px}
+  .hero-sign{gap:14px}
+  .hero-sign img{width:88px}
+  .hero-sign b{font-size:1.22rem;white-space:nowrap}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
